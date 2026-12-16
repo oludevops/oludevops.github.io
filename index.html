@@ -322,6 +322,7 @@
   .project-card:hover { background: var(--surface); }
   .project-card:nth-child(2n) { border-right: none; }
   .project-card:nth-last-child(-n+2) { border-bottom: none; }
+  .project-card:nth-last-child(2):nth-child(even) { border-bottom: 1px solid var(--border); }
   .projects-grid { grid-template-columns: repeat(2, 1fr); }
   .project-card.featured { background: var(--text); }
   .project-card.featured:hover { background: #2a2927; }
@@ -670,10 +671,10 @@
         <div class="proj-desc">Robot fleet telemetry on Google Cloud — Pub/Sub push to a private Cloud Run service writing to Cloud SQL, with least-privilege IAM and a live incident drill ending in a dead-letter replay.</div>
         <div class="proj-footer"><span class="proj-lang"><span class="lang-dot dot-gcp"></span>Cloud Run · Pub/Sub · Cloud SQL · IAM · Python</span><span class="proj-arrow">↗</span></div>
       </a>
-      <a class="project-card wide" href="https://github.com/oludevops/mcp-capacity-analysis-lab" target="_blank">
+      <a class="project-card" href="https://github.com/oludevops/mcp-capacity-analysis-lab" target="_blank">
         <div class="proj-header"><span></span><span class="proj-status status-live">Live</span></div>
-        <div class="proj-name">AI-Assisted Capacity Analysis: Claude Code &amp; MCP on Azure AKS</div>
-        <div class="proj-desc">A read-only MCP server that lets Claude Code analyse Kubernetes capacity across AKS, Log Analytics and a CMDB — p95 rightsizing with matching requests and limits, per-team savings, inventory drift detection, and three layers of guardrails so the AI can recommend but never change the cluster.</div>
+        <div class="proj-name">Claude Code + MCP Capacity Analysis</div>
+        <div class="proj-desc">Read-only MCP server giving Claude Code capacity insight across AKS, Log Analytics and a CMDB — p95 rightsizing, per-team savings and guardrails that block changes.</div>
         <div class="proj-footer"><span class="proj-lang"><span class="lang-dot dot-azure"></span>Claude Code · MCP · AKS · Log Analytics · KQL · Python</span><span class="proj-arrow">↗</span></div>
       </a>
     </div>
